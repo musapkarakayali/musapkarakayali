@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <img src="./assets/banner-light.svg" width="100%" alt="Ahmet Musap Karakayalı. Python, TypeScript, JavaScript, Java, React and C#.">
 </picture>
@@ -14,20 +16,6 @@
 I’m Musap, a fourth-year Computer Engineering student at Balıkesir University. I build web apps and Python tools that take repetitive work off people’s hands.
 
 I like figuring out what happens behind the interface, from keeping a desktop app responsive during price checks to testing approval workflows during my internship at Burgan Bank.
-
-## Featured projects
-
-**[Price Bot ↗](https://my-portfolyo-musap.vercel.app/#project-price-bot)**  
-Monitors four online stores in the background and sends Telegram alerts without repeating the same deal.  
-`Python` `Playwright` `httpx` `PyQt6`
-
-**[Internship Management System ↗](https://github.com/musapkarakayali/stajbasvurusistemi)**  
-A prototype for reviewing student journals and documents. Its chatbot answers questions from approved material without accessing student files.  
-`TypeScript` `Prisma` `SQLite`
-
-**[Travel Guide ↗](https://github.com/musapkarakayali/gezirehberi)**  
-A desktop app for exploring regional sights and local dishes. Travelers can save their ratings and reviews locally.  
-`Python` `PyQt5` `JSON`
 
 ## ◇ Tech Stack
 
@@ -46,12 +34,11 @@ A desktop app for exploring regional sights and local dishes. Travelers can save
   <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44">
 </p>
 
-## GitHub stats
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/valley.svg">
+  <img src="./assets/night-train.svg" width="100%" alt="A night train crossing a mountain valley under the stars.">
+</picture>
 
-[**8** public projects](https://github.com/musapkarakayali?tab=repositories) · **3** primarily Python · **2** primarily TypeScript  
-<sub>25 December 2026 · Excludes forks and this profile.</sub>
-
----
 
 <p align="center">
   Open to internships, part-time roles and collaborations.<br>
