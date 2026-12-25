@@ -30,7 +30,7 @@ A desktop guide to regional sights and local dishes. Travelers can rate places a
 
 ## GitHub stats
 
-[**8** public repositories](https://github.com/musapkarakayali?tab=repositories) excluding forks · **3** primarily Python · **2** primarily TypeScript  
+[**8** public repositories](https://github.com/musapkarakayali?tab=repositories) excluding forks and this profile · **3** primarily Python · **2** primarily TypeScript  
 <sub>Snapshot from 25 December 2026, based on GitHub’s primary language for each repository.</sub>
 
 ## Connect with me
