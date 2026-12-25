@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" role="img" aria-labelledby="title">
+<title id="title">Ahmet Musap Karakayalı — Software Development · FinTech · Automation</title>
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.25" fill="#8AA37C"/></pattern>
+  <clipPath id="panel"><rect width="960" height="216" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+<rect width="960" height="216" fill="#F8F8F3"/>
+<rect x="624" width="336" height="216" fill="url(#dots)" opacity=".33"/>
+<g fill="none" stroke="#8AA37C" stroke-width="1.55" stroke-linejoin="round">
+<path d="M666 172 L760 38 L814 120 L866 63 L937 172" opacity="0.83"/>
+<path d="M662 172 L758 43 L814 123 L866 68 L942 172" opacity="0.77"/>
+<path d="M658 172 L756 48 L814 126 L866 73 L947 172" opacity="0.72"/>
+<path d="M654 172 L754 53 L814 129 L866 78 L952 172" opacity="0.66"/>
+<path d="M650 172 L752 58 L814 132 L866 83 L957 172" opacity="0.61"/>
+<path d="M646 172 L750 63 L814 135 L866 88 L962 172" opacity="0.55"/>
+<path d="M642 172 L748 68 L814 138 L866 93 L967 172" opacity="0.50"/>
+<path d="M638 172 L746 73 L814 141 L866 98 L972 172" opacity="0.44"/>
+<path d="M634 172 L744 78 L814 144 L866 103 L977 172" opacity="0.39"/>
+<path d="M630 172 L742 83 L814 147 L866 108 L982 172" opacity="0.33"/>
+<path d="M626 172 L740 88 L814 150 L866 113 L987 172" opacity="0.28"/>
+<path d="M622 172 L738 93 L814 153 L866 118 L992 172" opacity="0.22"/>
+<path d="M618 172 L736 98 L814 156 L866 123 L997 172" opacity="0.17"/>
+</g>
+<path d="M666 172 760 38 814 120 866 63 937 172" fill="none" stroke="#2F6B4F" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#2F6B4F"><circle cx="760" cy="38" r="5"/><circle cx="866" cy="63" r="5"/></g>
+<text x="40" y="55" fill="#2F6B4F" font-family="Menlo,Consolas,monospace" font-size="21">~/musap $ whoami</text>
+<rect x="253" y="37" width="10" height="21" fill="#2F6B4F"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="38" y="121" fill="#18261E" font-size="47" font-weight="700" letter-spacing="-1.6">Ahmet Musap Karakayalı</text>
+<text x="40" y="170" fill="#2F6B4F" font-size="25">Software Development · FinTech · Automation</text>
+</g></g></svg>
