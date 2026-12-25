@@ -1,40 +1,54 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Ahmet Musap Karakayalı — Software Development · FinTech · Automation">
+  <img src="./assets/banner-light.svg" width="100%" alt="Ahmet Musap Karakayalı — Web Development and Automation. Python, TypeScript, JavaScript, Java, React and C#.">
 </picture>
+
+<p align="center">
+  <a href="https://my-portfolyo-musap.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ahmet-musap-karakayali-323705293"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:musapkarakayali@gmail.com"><b>Email</b></a>
+</p>
 
 ## About me
 
-I’m a fourth-year Computer Engineering student at Balıkesir University. I build web applications and Python tools that automate repetitive work.
+I’m Musap, a fourth-year Computer Engineering student at Balıkesir University. I build web apps and Python tools that take repetitive work off people’s hands.
 
-During my internship at Burgan Bank, I tested approval workflows in Zeebe and used JMeter and Kibana to investigate how login requests behaved under load.
+I like figuring out what happens behind the interface, from keeping a desktop app responsive during price checks to testing approval workflows during my internship at Burgan Bank.
 
 ## Featured projects
 
-**[Price Bot](https://my-portfolyo-musap.vercel.app/#project-price-bot)** · `Python` `httpx` `PyQt6`  
-Tracks prices across four online stores and filters out duplicate Telegram alerts. Background checks run asynchronously so the desktop app stays responsive.
+**[Price Bot ↗](https://my-portfolyo-musap.vercel.app/#project-price-bot)**  
+Monitors four online stores in the background and sends Telegram alerts without repeating the same deal.  
+`Python` `Playwright` `httpx` `PyQt6`
 
-**[Internship Management System](https://github.com/musapkarakayali/stajbasvurusistemi)** · `TypeScript` `Prisma` `SQLite`  
-A prototype for reviewing internship documents and student journals. A separate chatbot answers questions from published guidance and approved replies, keeping student files out of the chat.
+**[Internship Management System ↗](https://github.com/musapkarakayali/stajbasvurusistemi)**  
+A prototype for reviewing student journals and documents. Its chatbot answers questions from approved material without accessing student files.  
+`TypeScript` `Prisma` `SQLite`
 
-**[Travel Guide](https://github.com/musapkarakayali/gezirehberi)** · `Python` `PyQt5`  
-A desktop guide to regional sights and local dishes. Travelers can rate places and write reviews, which the app saves locally in JSON.
+**[Travel Guide ↗](https://github.com/musapkarakayali/gezirehberi)**  
+A desktop app for exploring regional sights and local dishes. Travelers can save their ratings and reviews locally.  
+`Python` `PyQt5` `JSON`
 
-## Tech stack
+## Languages & tools
 
-**Languages** · Python, TypeScript, JavaScript, Java, C#  
-**Web & desktop** · React, PyQt, Flutter  
-**Data** · SQLite, Prisma, Pandas  
+<p align="center">
+  <picture>
+    <source media="(max-width: 650px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, Java, C#, React, Flutter, SQLite and Git">
+  </picture>
+</p>
+
 **Automation & testing** · Playwright, httpx, Apache JMeter  
-**Workflows & monitoring** · Zeebe, Elasticsearch, Kibana
+**Data & monitoring** · Pandas, Prisma, Elasticsearch, Kibana
 
 ## GitHub stats
 
-[**8** public repositories](https://github.com/musapkarakayali?tab=repositories) excluding forks and this profile · **3** primarily Python · **2** primarily TypeScript  
-<sub>Snapshot from 25 December 2026, based on GitHub’s primary language for each repository.</sub>
+[**8** public projects](https://github.com/musapkarakayali?tab=repositories) · **3** primarily Python · **2** primarily TypeScript  
+<sub>25 December 2026 · Excludes forks and this profile.</sub>
 
-## Connect with me
+---
 
-[Portfolio](https://my-portfolyo-musap.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ahmet-musap-karakayali-323705293) · [musapkarakayali@gmail.com](mailto:musapkarakayali@gmail.com)
-
-<sub>Open to internships, part-time roles and project collaborations.</sub>
+<p align="center">
+  Open to internships, part-time roles and collaborations.<br>
+  <a href="mailto:musapkarakayali@gmail.com">musapkarakayali@gmail.com</a>
+</p>
