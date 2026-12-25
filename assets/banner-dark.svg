@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="1080" height="460" role="img" aria-labelledby="title">
-<title id="title">Ahmet Musap Karakayalı — Web Development and Automation</title>
+<title id="title">Ahmet Musap Karakayalı</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b142a"/><stop offset=".32" stop-color="#172946"/><stop offset=".76" stop-color="#edac88"/></linearGradient>
 <linearGradient id="hood" x2="1" y2=".3"><stop stop-color="#a6fce1"/><stop offset=".12" stop-color="#42ac99"/><stop offset=".5" stop-color="#174758"/><stop offset=".9" stop-color="#206e71"/><stop offset="1" stop-color="#74ddbe"/></linearGradient>
@@ -270,8 +270,8 @@
 <path transform="translate(74 408) scale(0.49920000000000003)" fill="#0b1d30" d="M0 -100L-13 -59L-7 -62L-19 -34L-10 -39L-26 0H26L10 -39L19 -34L7 -62L13 -59Z"/>
 <rect x="0" y="404" width="1080" height="60" rx="0" fill="#0b1d30"/>
 <g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
- <text x="540" y="73" font-size="56" font-weight="700" letter-spacing="-2" fill="#f5faff">Ahmet Musap Karakayalı</text>
- <text x="540" y="116" font-size="27" letter-spacing="1.2" fill="#a4e7d6">Web Development · Automation</text></g>
+ <text x="540" y="95" font-size="58" font-weight="700" letter-spacing="-2" fill="#f5faff">Ahmet Musap Karakayalı</text>
+ </g>
 <rect x="267" y="384" width="546" height="13" rx="4" fill="#875450"/>
 <rect x="267" y="384" width="546" height="4" rx="2" fill="#ffbf88"/>
 <rect x="285" y="397" width="20" height="63" rx="0" fill="#071021"/>

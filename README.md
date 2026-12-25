@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Ahmet Musap Karakayalı — Web Development and Automation. Python, TypeScript, JavaScript, Java, React and C#.">
+  <img src="./assets/banner-light.svg" width="100%" alt="Ahmet Musap Karakayalı. Python, TypeScript, JavaScript, Java, React and C#.">
 </picture>
 
 <p align="center">
@@ -29,17 +29,22 @@ A prototype for reviewing student journals and documents. Its chatbot answers qu
 A desktop app for exploring regional sights and local dishes. Travelers can save their ratings and reviews locally.  
 `Python` `PyQt5` `JSON`
 
-## Languages & tools
+## ◇ Tech Stack
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 650px)" srcset="./assets/stack-mobile.svg">
-    <img src="./assets/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, Java, C#, React, Flutter, SQLite and Git">
-  </picture>
+<p>
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="44" height="44">
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="./assets/icons/java.svg" alt="Java" title="Java" width="44" height="44">
+  <img src="./assets/icons/csharp.svg" alt="C#" title="C#" width="44" height="44">
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="44" height="44">
+  <img src="./assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="44" height="44">
+  <img src="./assets/icons/sqlite.svg" alt="SQLite" title="SQLite" width="44" height="44">
+  <img src="./assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="44" height="44">
+  <img src="./assets/icons/elasticsearch.svg" alt="Elasticsearch" title="Elasticsearch" width="44" height="44">
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="44" height="44">
+  <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" width="44" height="44">
 </p>
-
-**Automation & testing** · Playwright, httpx, Apache JMeter  
-**Data & monitoring** · Pandas, Prisma, Elasticsearch, Kibana
 
 ## GitHub stats
 
